@@ -23,4 +23,5 @@
 * And hit finish. Now you can even close the software and it will start when you press the scan button on your scanner.
 <img width="345" alt="2022-09-11 12_35_46-Profile" src="https://user-images.githubusercontent.com/69326203/189523215-8d2f5d1d-ffe4-40f4-9193-980aa4f7231e.png">
 
-
+* Now its only left to set Naps2 as the default scanner applikation:
+[How to set Naps2 as default](https://github.com/devinSpitz/ScanOrganizer/wiki/Naps---How-to-set-as-default-scanner-app-on-button-touch)
