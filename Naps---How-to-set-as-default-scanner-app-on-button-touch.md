@@ -7,5 +7,5 @@
 * Than select your scanner and after that the properties  
 <img width="270" alt="2022-09-11 18_27_46-Scanner und Kameras" src="https://user-images.githubusercontent.com/69326203/189538614-b957ba39-7a85-47cf-bc80-a253bbe4f847.png">
 
-* Lastly select Naps to as default  
+* Lastly select Naps as default  
 <img width="200" alt="2022-09-11 18_28_09-Eigenschaften von CANON P-208II USB" src="https://user-images.githubusercontent.com/69326203/189538642-7f6897e2-ed08-4203-8cc2-54875df23804.png">
